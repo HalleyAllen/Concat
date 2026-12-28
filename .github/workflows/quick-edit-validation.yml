@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# SPDX-FileCopyrightText: 2026 Jareer Abdullah
+name: Validate quick edit bundles
+
+on:
+  push:
+    branches:
+      - validation/quick-edit-bundles-20261228-45v6x01s
+
+permissions:
+  contents: read
+
+jobs:
+  bundles:
+    uses: ./.github/workflows/build-app.yml
+    with:
+      ref: 2a618637cb3b3a850898b4f88087b8902088644c
